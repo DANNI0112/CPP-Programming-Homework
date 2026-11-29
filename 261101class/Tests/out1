@@ -1,0 +1,4 @@
+Line 1: letters=10 digits=4 spaces=2 others=0
+Line 2: letters=14 digits=2 spaces=3 others=5
+Line 3: letters=4 digits=0 spaces=0 others=0
+Longest: C++11: auto & constexpr!
