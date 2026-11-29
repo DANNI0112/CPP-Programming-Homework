@@ -1,0 +1,12 @@
+OK
+1900-01-01 Monday day=1 leap=no
+OK
+2100-12-31 Friday day=365 leap=no
+73413
+OK
+-73413
+2100-12-31
+1900-01-01
+OK
+2026-11-17 Tuesday day=321 leap=no
+0

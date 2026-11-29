@@ -1,0 +1,25 @@
+24
+set 2023 12 31
+inc
+info
+dec
+info
+set 2024 2 28
+inc
+print
+inc
+print
+set 2023 2 28
+inc
+print
+set 2024 3 1
+dec
+print
+set 2023 3 1
+dec
+print
+set 2023 5 1
+dec
+print
+dec
+get

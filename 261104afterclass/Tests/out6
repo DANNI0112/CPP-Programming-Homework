@@ -1,0 +1,47 @@
+2000-01-01 Saturday day=1 leap=yes
+2000-01-01 Saturday day=1 leap=yes
+-7415
+2000-01-01
+Invalid date
+2000-01-01 Saturday day=1 leap=yes
+35736
+-13671
+OK
+OK
+Invalid date
+OK
+2023-06-22 Thursday day=173 leap=no
+7541
+2024-01-10
+OK
+1945-03-29 Thursday day=88 leap=no
+1945 3 28
+1945-03-26 Monday day=85 leap=no
+OK
+42150
+2051-02-27
+-18089
+2051-11-10
+OK
+OK
+-50031
+1905 5 1
+1905-05-01
+1905-09-17
+1905 5 2
+OK
+1951-01-28 Sunday day=28 leap=no
+1952-03-23 Sunday day=83 leap=yes
+OK
+12437
+1978-03-18 Saturday day=77 leap=no
+OK
+1914-03-24 Tuesday day=83 leap=no
+Invalid date
+OK
+36402
+26200
+-15541
+2056-03-09 Thursday day=69 leap=yes
+2055-05-03
+2056-03-08 Wednesday day=68 leap=yes

@@ -1,0 +1,13 @@
+12
+set 2020 2 29
+peek 366
+peek -366
+print
+add 0
+print
+diff 2020 3 1
+diff 2020 2 28
+diff 2019 2 28
+diff 2021 2 28
+diff 2020 2 30
+info

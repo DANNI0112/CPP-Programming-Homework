@@ -1,0 +1,13 @@
+12
+info
+set 2024 2 29
+info
+set 2023 2 29
+inc
+print
+add 365
+info
+peek -1000
+diff 2000 1 1
+dec
+get

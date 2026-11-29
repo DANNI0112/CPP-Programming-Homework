@@ -1,0 +1,15 @@
+14
+set 1900 1 1
+info
+set 2100 12 31
+info
+diff 1900 1 1
+set 1900 1 1
+diff 2100 12 31
+add 73413
+print
+add -73413
+print
+set 2026 11 17
+info
+diff 2026 11 17

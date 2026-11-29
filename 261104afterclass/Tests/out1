@@ -1,0 +1,9 @@
+2000-01-01 Saturday day=1 leap=yes
+OK
+2024-02-29 Thursday day=60 leap=yes
+Invalid date
+2024-03-01
+2025-03-01 Saturday day=60 leap=no
+2022-06-05
+9191
+2025 2 28
