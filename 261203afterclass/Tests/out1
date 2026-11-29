@@ -1,0 +1,9 @@
+a abc 3 1
+b abc 3 2
+c abc 3 3
+self abc 3 3
+mod XYZ abc abc
+show abc 3 4
+after 3
+p deep 4
+end 3
