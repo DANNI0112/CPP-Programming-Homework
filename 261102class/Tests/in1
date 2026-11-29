@@ -1,0 +1,9 @@
+8
+print
+set 23 59 58
+tick 1
+print
+tick 2
+print
+set 24 0 0
+get

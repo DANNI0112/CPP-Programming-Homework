@@ -1,0 +1,61 @@
+60
+print
+set 16 26 26
+set 9 46 43
+set 17 29 46
+tick 127
+set 8 43 7
+tick 147
+print
+set -3 61 32
+print
+set 13 31 55
+set 16 11 34
+tick 24
+get
+tick 29
+tick 8
+print
+print
+tick 183
+get
+print
+set 13 63 6
+tick 141
+tick 72
+print
+set 10 31 41
+print
+get
+set 14 24 18
+set 9 0 30
+tick 58
+tick 200
+tick 103
+print
+get
+tick 127
+tick 168
+set 17 10 48
+set 18 43 23
+print
+print
+get
+get
+set 10 44 45
+set 14 49 40
+set 9 4 16
+tick 80
+set 1 38 22
+get
+tick 65
+set 9 56 36
+get
+print
+tick 123
+tick 13
+tick 139
+get
+print
+get
+tick 86

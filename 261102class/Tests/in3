@@ -1,0 +1,11 @@
+10
+set 0 59 59
+tick 1
+print
+set 11 59 59
+tick 1
+print
+tick 86400
+print
+tick 43200
+print

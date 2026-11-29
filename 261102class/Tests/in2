@@ -1,0 +1,13 @@
+12
+set 9 5 7
+print
+set -1 0 0
+print
+set 0 60 0
+print
+set 0 0 60
+print
+set 12 -3 0
+print
+set 23 59 59
+print
