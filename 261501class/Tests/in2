@@ -1,0 +1,9 @@
+8
+P int -5 -3
+P int 8 8
+P double -0.5 -2.0
+P double 4.25 4.25
+P cstr zebra zebra
+P cstr Apple apple
+A int 6 100 -100 0 50 -50 25
+A double 3 0.1 0.2 0.3
