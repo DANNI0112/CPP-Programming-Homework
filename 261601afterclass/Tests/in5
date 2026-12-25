@@ -1,0 +1,13 @@
+12
+PF 1
+PF 2
+PF 3
+PB 4
+PB 5
+INS 2 99
+DEL 4
+DF
+DB
+INS 3 88
+INS 0 -10
+DEL 2

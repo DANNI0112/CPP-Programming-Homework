@@ -1,0 +1,7 @@
+6
+DF
+DB
+DEL 0
+INS -1 99
+INS 1 88
+CLR
